@@ -1,0 +1,7 @@
+{
+  "source": "sample_media",
+  "endpoints": [
+    {"name": "Demo display A", "directory": "demo_output/display-a", "run_at_utc": "08:00"},
+    {"name": "Demo display B", "directory": "demo_output/display-b", "run_at_utc": "08:05"}
+  ]
+}
